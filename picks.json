@@ -369143,7 +369143,12 @@
      0.94
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-04T17:20:02+00:00",
    "last_price": 0.94
   },
@@ -369922,7 +369927,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.95
   },
@@ -371893,7 +371903,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 4.16,
+    "staked": 99.84
+   },
    "last_seen": "2026-12-02T11:12:46+00:00",
    "last_price": 0.95
   },
@@ -378178,7 +378193,12 @@
      0.959
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-03T13:45:58+00:00",
    "last_price": 0.959
   },
@@ -379205,7 +379225,12 @@
      0.963
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.72,
+    "staked": 99.28
+   },
    "last_seen": "2026-12-02T11:12:46+00:00",
    "last_price": 0.963
   },
@@ -379548,7 +379573,12 @@
      0.963
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.75,
+    "staked": 99.25
+   },
    "last_seen": "2026-12-04T08:31:22+00:00",
    "last_price": 0.963
   },
@@ -381453,11 +381483,15 @@
     [
      "2026-12-02T11:12:46+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-02T11:12:46+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXHORMUZPEAK-26DEC06-T7:no": {
    "id": "fav:KXHORMUZPEAK-26DEC06-T7:no",
@@ -382868,7 +382902,12 @@
      0.955
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.11,
+    "staked": 99.89
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.955
   },
@@ -384284,10 +384323,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXBTCD-26DEC0309-T51299.99:yes": {
@@ -386011,7 +386054,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-03T13:45:58+00:00",
    "last_price": 0.96
   },
@@ -386053,7 +386101,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-04T08:31:22+00:00",
    "last_price": 0.97
   },
@@ -386169,11 +386222,15 @@
     [
      "2026-12-03T13:45:58+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-03T13:45:58+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
   },
   "fav:KXITFMATCH-26DEC02ELDBAS-ELD:no": {
    "id": "fav:KXITFMATCH-26DEC02ELDBAS-ELD:no",
@@ -386425,10 +386482,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXSAUDIPLGAME-26DEC03HILDIR-DIR:no": {
@@ -387977,10 +388038,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXLIGUE1TOTAL-26DEC06RENSTB-6:no": {
@@ -388320,7 +388385,12 @@
      0.942
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.91,
+    "staked": 99.09
+   },
    "last_seen": "2026-12-03T13:45:58+00:00",
    "last_price": 0.942
   },
@@ -391039,7 +391109,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.96
   },
@@ -391610,7 +391685,12 @@
      0.962
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.24,
+    "staked": 99.76
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.962
   },
@@ -392251,7 +392331,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-04T17:20:02+00:00",
    "last_price": 0.97
   },
@@ -392552,7 +392637,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -392590,7 +392680,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-04T08:31:22+00:00",
    "last_price": 0.96
   },
@@ -392768,10 +392863,14 @@
     [
      "2026-12-05T00:06:46+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T00:06:46+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLSPREAD-26DEC06MIADEN-DEN36:no": {
@@ -393847,10 +393946,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXHIGHAUS-26DEC04-B86.5:no": {
@@ -394405,11 +394508,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLRSHYDS-26DEC06JACCHI-CHIKMONANGAI25-80:no": {
    "id": "fav:KXNFLRSHYDS-26DEC06JACCHI-CHIKMONANGAI25-80:no",
@@ -396374,10 +396481,14 @@
     [
      "2026-12-05T07:30:27+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T07:30:27+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXITFMATCH-26DEC04BEHMIL-MIL:no": {
@@ -396463,10 +396574,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXHORMUZMAX-26DEC06-DEC01:no": {
@@ -396660,7 +396775,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-04T17:20:02+00:00",
    "last_price": 0.97
   },
@@ -398165,7 +398285,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T16:31:35+00:00",
    "last_price": 0.97
   },
@@ -398217,10 +398342,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06SFNYG-SFKBLACK26:no": {
@@ -398263,11 +398392,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06JACCHI-JACTLAWRENCE16:no": {
    "id": "fav:KXNFLFIRSTTD-26DEC06JACCHI-JACTLAWRENCE16:no",
@@ -398313,10 +398446,14 @@
     [
      "2026-12-05T16:31:35+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T16:31:35+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06LACTB-LACLMCCONKEY15:no": {
@@ -398363,10 +398500,14 @@
     [
      "2026-12-05T16:31:35+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T16:31:35+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-160:no": {
@@ -398443,10 +398584,14 @@
     [
      "2026-12-04T17:20:02+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-04T17:20:02+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXDPWORLDTOUR-NEGC26-JLUI:no": {
@@ -398876,10 +399021,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXETH-26DEC0417-B1640:no": {
@@ -399428,7 +399577,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -400817,7 +400971,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -401063,10 +401222,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXCBDECISIONCANADA-26DEC-H0:no": {
@@ -401776,7 +401939,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.97
   },
@@ -401863,11 +402031,15 @@
     [
      "2026-12-05T22:46:53+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T22:46:53+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNCAAFSPREAD-26DEC04SDSUBSU-SDSU8:no": {
    "id": "fav:KXNCAAFSPREAD-26DEC04SDSUBSU-SDSU8:no",
@@ -402035,7 +402207,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.97
   },
@@ -402814,10 +402991,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXUFCMOV-26DEC05HUSSOS-SOSSUB:no": {
@@ -403510,10 +403691,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXHIGHLAX-26DEC05-B63.5:no": {
@@ -403602,10 +403787,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXHIGHTPHX-26DEC05-B60.5:no": {
@@ -405615,7 +405804,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -405701,11 +405895,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFL1HFT-26DEC06MIADEN-TIEDEN:no": {
    "id": "fav:KXNFL1HFT-26DEC06MIADEN-TIEDEN:no",
@@ -406084,7 +406282,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T00:06:46+00:00",
    "last_price": 0.95
   },
@@ -409211,7 +409414,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T16:31:35+00:00",
    "last_price": 0.96
   },
@@ -409249,7 +409457,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T07:30:27+00:00",
    "last_price": 0.97
   },
@@ -409385,10 +409598,14 @@
     [
      "2026-12-05T22:46:53+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T22:46:53+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLTD-26DEC06GBNO-NOCOLAVE12-2:no": {
@@ -409515,10 +409732,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06MIADEN-DENBNIX10:no": {
@@ -409565,11 +409786,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLTDPROT-26DEC06MIADEN-DENTBADIE28-1:no": {
    "id": "fav:KXNFLTDPROT-26DEC06MIADEN-DENTBADIE28-1:no",
@@ -410070,10 +410295,14 @@
     [
      "2026-12-05T07:30:27+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T07:30:27+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXINDSLTOTAL-26DEC05IKSMOH-1:yes": {
@@ -410951,7 +411180,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -411133,7 +411367,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -411691,10 +411930,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNETFLIXRANKMOVIERUNNERUP-26DEC07-INA:yes": {
@@ -411943,11 +412186,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXENGNLTOTAL-26DEC05SOUHTO-1:yes": {
    "id": "fav:KXENGNLTOTAL-26DEC05SOUHTO-1:yes",
@@ -412553,7 +412800,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -413209,7 +413461,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -415051,7 +415308,12 @@
      0.967
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.31,
+    "staked": 99.69
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.967
   },
@@ -415832,7 +416094,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -415874,7 +416141,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -415916,7 +416188,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -415958,7 +416235,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -416044,10 +416326,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXCZEFLTOTAL-26DEC06VIKTEP-1:yes": {
@@ -416090,10 +416376,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXLIGUE1SPREAD-26DEC06RENSTB-STB3:no": {
@@ -416216,11 +416506,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLTD-26DEC06JACCHI-JACJMEYERS3-2:no": {
    "id": "fav:KXNFLTD-26DEC06JACCHI-JACJMEYERS3-2:no",
@@ -416262,10 +416556,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06JACCHI-JACAABDULLAH20:no": {
@@ -416350,10 +416648,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLTD-26DEC06SFNYG-NYGILIKELY9-2:no": {
@@ -416396,11 +416698,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06GBNO-NODVELE14:no": {
    "id": "fav:KXNFLFIRSTTD-26DEC06GBNO-NODVELE14:no",
@@ -417223,10 +417529,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXBTC-26DEC1117-B43750:no": {
@@ -417986,7 +418296,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -418591,7 +418906,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -418633,7 +418953,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": false,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": -99.96,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -418675,7 +419000,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419436,7 +419766,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419474,7 +419809,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419552,10 +419892,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNBA1H-26DEC05BOSDET-TIE:no": {
@@ -419678,7 +420022,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419720,7 +420069,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -419844,7 +420198,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419925,7 +420284,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -419963,7 +420327,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.97
   },
@@ -420041,10 +420410,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLRSHYDS-26DEC06DETATL-DETJGIBBS0-200:no": {
@@ -420117,10 +420490,14 @@
     [
      "2026-12-05T22:46:53+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T22:46:53+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXLALIGA1HSPREAD-26DEC06ATHRMA-ATH2:no": {
@@ -420155,10 +420532,14 @@
     [
      "2026-12-05T22:46:53+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T22:46:53+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06SFNYG-SFBPURDY13:no": {
@@ -420197,11 +420578,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXBTC-26DEC0617-B44875:no": {
    "id": "fav:KXBTC-26DEC0617-B44875:no",
@@ -420277,10 +420662,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLESCALATORRECYDS-26DEC06WASTEN-WASSDIGGS3:no": {
@@ -420319,11 +420708,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.9694
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.9693
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.9694
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.9693
   },
   "fav:KXNFLTD-26DEC06HOUPIT-HOUNCOLLINS12-2:no": {
    "id": "fav:KXNFLTD-26DEC06HOUPIT-HOUNCOLLINS12-2:no",
@@ -420361,10 +420754,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXHIGHAUS-26DEC06-B72.5:no": {
@@ -420842,7 +421239,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -420966,7 +421368,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421090,7 +421497,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421128,7 +421540,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421378,11 +421795,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXNHLFIRSTGOAL-26DEC05TORCAR-CARLSTANKOVEN22:no": {
    "id": "fav:KXNHLFIRSTGOAL-26DEC05TORCAR-CARLSTANKOVEN22:no",
@@ -421504,7 +421925,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421542,7 +421968,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421580,7 +422011,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.96
   },
@@ -421616,11 +422052,15 @@
     [
      "2026-12-05T22:46:53+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-05T22:46:53+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXNFLTD-26DEC06HOUPIT-HOUMKLEIN83-1:no": {
    "id": "fav:KXNFLTD-26DEC06HOUPIT-HOUMKLEIN83-1:no",
@@ -421738,10 +422178,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXSERIEASCORE-26DEC06LAZATA-LAZ3ATA2:no": {
@@ -421780,10 +422224,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXPGATOUR-HEWC26-WKIM:no": {
@@ -421822,11 +422270,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.953
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.949
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.953
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.949
   },
   "fav:KXBOLPDIVGAME-26DEC06ARECLU-TIE:no": {
    "id": "fav:KXBOLPDIVGAME-26DEC06ARECLU-TIE:no",
@@ -421864,10 +422316,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06WASTEN-TENCTATE14:no": {
@@ -421948,11 +422404,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXNFLPASSYDS-26DEC06SFNYG-NYGJMCCARTHY9-350:no": {
    "id": "fav:KXNFLPASSYDS-26DEC06SFNYG-NYGJMCCARTHY9-350:no",
@@ -421990,11 +422450,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXNFLTDPROT-26DEC06JACCHI-JACTKOZIOL88-1:no": {
    "id": "fav:KXNFLTDPROT-26DEC06JACCHI-JACTKOZIOL88-1:no",
@@ -422112,10 +422576,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06SFNYG-SFKALLEN10:no": {
@@ -422196,11 +422664,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXANTHVSPEND-06DEC26-T57P0:no": {
    "id": "fav:KXANTHVSPEND-06DEC26-T57P0:no",
@@ -422529,10 +423001,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.949
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.949
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.949
   },
   "fav:KXNCAAFTEAMTOTAL-26DEC05TEXUGA-TEX28:no": {
@@ -422614,10 +423090,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXAAAGASW-26DEC07-3.4700:yes": {
@@ -422944,7 +423424,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423154,7 +423639,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423278,7 +423768,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423316,7 +423811,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423439,7 +423939,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423519,7 +424024,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423557,7 +424067,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423595,7 +424110,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423671,7 +424191,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423709,7 +424234,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423747,7 +424277,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-05T22:46:53+00:00",
    "last_price": 0.95
   },
@@ -423789,7 +424324,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -423829,10 +424369,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.95
   },
   "fav:KXNFLOT-26DEC06GBNO-Y:no": {
@@ -423871,11 +424415,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLOT-26DEC06CINCLE-Y:no": {
    "id": "fav:KXNFLOT-26DEC06CINCLE-Y:no",
@@ -423913,10 +424461,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.95
   },
   "fav:KXSWISSLEAGUETOTAL-26DEC06FCBSER-1:yes": {
@@ -424039,10 +424591,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.95
   },
   "fav:KXF1TOPCONSTRUCTOR-ABUD26-MCL:no": {
@@ -424121,7 +424677,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424159,7 +424720,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424197,7 +424763,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424235,7 +424806,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424273,7 +424849,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424311,7 +424892,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424387,7 +424973,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424501,7 +425092,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424577,7 +425173,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424615,7 +425216,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424653,7 +425259,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424689,10 +425300,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNBAASTPROT-26DEC05MEMPOR-PORSHENDERSON00-6:no": {
@@ -424729,7 +425344,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424767,7 +425387,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424805,7 +425430,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424843,7 +425473,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424881,7 +425516,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424919,7 +425559,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424957,7 +425602,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -424995,7 +425645,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -425033,7 +425688,12 @@
      0.97
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 1.01,
+    "staked": 99.99
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.97
   },
@@ -425069,10 +425729,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXOPENVREQ-06DEC26-T21P1:no": {
@@ -425335,11 +425999,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLREC-26DEC06GBNO-NOJTYSON0-9:no": {
    "id": "fav:KXNFLREC-26DEC06GBNO-NOJTYSON0-9:no",
@@ -425373,10 +426041,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06GBNO-NOJTYSON0:no": {
@@ -425411,10 +426083,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXNFLFIRSTTD-26DEC06GBNO-GBSWILLIAMS83:no": {
@@ -425449,10 +426125,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXARGPREMDIVSPREAD-26DEC06CARCBOC-BOC3:no": {
@@ -425487,11 +426167,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXNFLTD-26DEC06BUFNE-BUFDMOORE2-2:no": {
    "id": "fav:KXNFLTD-26DEC06BUFNE-BUFDMOORE2-2:no",
@@ -425525,10 +426209,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXGOOGVREQ-06DEC26-T9P1:no": {
@@ -425677,10 +426365,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.97
   },
   "fav:KXBTCD-26DEC0523-T43899.99:yes": {
@@ -425717,7 +426409,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425755,7 +426452,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425793,7 +426495,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425869,7 +426576,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425907,7 +426619,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425945,7 +426662,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -425983,7 +426705,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426019,10 +426746,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNHLGOAL-26DEC05DALVAN-DALJROBERTSON21-2:no": {
@@ -426059,7 +426790,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426095,11 +426831,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.97
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.97
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXT10MATCH-26DEC051100LANCCCYNGNTL-YNGNTL:yes": {
    "id": "fav:KXT10MATCH-26DEC051100LANCCCYNGNTL-YNGNTL:yes",
@@ -426173,7 +426913,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426211,7 +426956,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426249,7 +426999,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426287,7 +427042,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426325,7 +427085,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426363,7 +427128,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426401,7 +427171,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426439,7 +427214,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426477,7 +427257,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426515,7 +427300,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426553,7 +427343,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426591,7 +427386,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426629,7 +427429,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426667,7 +427472,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426705,7 +427515,12 @@
      0.96
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 2.04,
+    "staked": 99.96
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.96
   },
@@ -426741,11 +427556,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.96
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
   },
   "fav:KXMYSLGAME-26DEC06JOHKUA-TIE:no": {
    "id": "fav:KXMYSLGAME-26DEC06JOHKUA-TIE:no",
@@ -426893,10 +427712,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLSPREAD-26DEC06CARMIN-CAR15:no": {
@@ -426931,10 +427754,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLFIRSTTD-26DEC06MIADEN-DENPBRYANT13:no": {
@@ -426969,10 +427796,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXOPENVREQ-06DEC26-T18P8:no": {
@@ -427121,10 +427952,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXNFLTD-26DEC07DALSEA-DALHLUEPKE30-1:no": {
@@ -427159,10 +427994,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.96
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.96
   },
   "fav:KXRAIN-26DEC06-NYC:yes": {
@@ -427237,7 +428076,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427275,7 +428119,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427311,11 +428160,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.9537
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.9527
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.9537
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.9527
   },
   "fav:KXNCAAF2HSPREAD-26DEC05UNTUTSA-UTSA7:no": {
    "id": "fav:KXNCAAF2HSPREAD-26DEC05UNTUTSA-UTSA7:no",
@@ -427351,7 +428204,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427389,7 +428247,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427465,7 +428328,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427501,10 +428369,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.95
   },
   "fav:KXNHLTOTAL-26DEC05UTALA-5:yes": {
@@ -427541,7 +428413,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427579,7 +428456,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427617,7 +428499,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427655,7 +428542,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427693,7 +428585,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427731,7 +428628,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427769,7 +428671,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": true,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": 3.09,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427807,7 +428714,12 @@
      0.95
     ]
    ],
-   "result": null,
+   "result": {
+    "won": false,
+    "settled_seen": "2026-12-06T13:09:33+00:00",
+    "profit": -99.91,
+    "staked": 99.91
+   },
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
   },
@@ -427843,11 +428755,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXROML1TOTAL-26DEC06BOTUCL-6:no": {
    "id": "fav:KXROML1TOTAL-26DEC06BOTUCL-6:no",
@@ -427919,10 +428835,14 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
+   "last_seen": "2026-12-06T13:09:33+00:00",
    "last_price": 0.95
   },
   "fav:KXEREDIVISIETOTAL-26DEC06ADOEXC-1:yes": {
@@ -428071,11 +428991,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXURYPDSPREAD-26DEC06PENLIV-LIV2:no": {
    "id": "fav:KXURYPDSPREAD-26DEC06PENLIV-LIV2:no",
@@ -428147,11 +429071,15 @@
     [
      "2026-12-06T03:48:08+00:00",
      0.95
+    ],
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
     ]
    ],
    "result": null,
-   "last_seen": "2026-12-06T03:48:08+00:00",
-   "last_price": 0.95
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
   },
   "fav:KXELITESERIENSPREAD-26DEC06HAKSAN-SAN3:no": {
    "id": "fav:KXELITESERIENSPREAD-26DEC06HAKSAN-SAN3:no",
@@ -428456,6 +429384,4490 @@
    "result": null,
    "last_seen": "2026-12-06T03:48:08+00:00",
    "last_price": 0.95
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06BRAOMA-OMA:yes": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06BRAOMA-OMA:yes",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06BRAOMA-OMA",
+   "side": "yes",
+   "legs": [],
+   "title": "Amir Omarkhanov wins",
+   "outcome": "Amir Omarkhanov",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.0426
+   },
+   "settles_at": "2026-12-06T14:10:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06BRAOMA-BRA:no": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06BRAOMA-BRA:no",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06BRAOMA-BRA",
+   "side": "no",
+   "legs": [],
+   "title": "Gabriele Thomas Brancatelli wins",
+   "outcome": "NOT Gabriele Thomas Brancatelli",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.0426
+   },
+   "settles_at": "2026-12-06T14:10:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXLALIGA1H-26DEC06OSAELC-ELC:no": {
+   "id": "fav:KXLALIGA1H-26DEC06OSAELC-ELC:no",
+   "strategy": "favorite",
+   "ticker": "KXLALIGA1H-26DEC06OSAELC-ELC",
+   "side": "no",
+   "legs": [],
+   "title": "Elche wins 1st Half",
+   "outcome": "NOT Elche wins 1st Half",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxlaliga1h",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.119
+   },
+   "settles_at": "2026-12-06T16:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTCD-26DEC0617-T43499.99:yes": {
+   "id": "fav:KXBTCD-26DEC0617-T43499.99:yes",
+   "strategy": "favorite",
+   "ticker": "KXBTCD-26DEC0617-T43499.99",
+   "side": "yes",
+   "legs": [],
+   "title": "Bitcoin price on Dec 6, 2026?",
+   "outcome": "$43,500 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtcd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTCD-26DEC0617-T49499.99:no": {
+   "id": "fav:KXBTCD-26DEC0617-T49499.99:no",
+   "strategy": "favorite",
+   "ticker": "KXBTCD-26DEC0617-T49499.99",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price on Dec 6, 2026?",
+   "outcome": "NOT $49,500 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtcd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXCZEFLGAME-26DEC06BOHFCZ-FCZ:no": {
+   "id": "fav:KXCZEFLGAME-26DEC06BOHFCZ-FCZ:no",
+   "strategy": "favorite",
+   "ticker": "KXCZEFLGAME-26DEC06BOHFCZ-FCZ",
+   "side": "no",
+   "legs": [],
+   "title": "Zlin wins",
+   "outcome": "NOT Zlin",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxczeflgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.0774
+   },
+   "settles_at": "2026-12-06T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXSERIEATOTAL-26DEC06LAZATA-1:yes": {
+   "id": "fav:KXSERIEATOTAL-26DEC06LAZATA-1:yes",
+   "strategy": "favorite",
+   "ticker": "KXSERIEATOTAL-26DEC06LAZATA-1",
+   "side": "yes",
+   "legs": [],
+   "title": "Will over 0.5 goals be scored?",
+   "outcome": "Over 0.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxserieatotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2024
+   },
+   "settles_at": "2026-12-06T18:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXCHLLDPSPREAD-26DEC06UCOUC-UCO3:no": {
+   "id": "fav:KXCHLLDPSPREAD-26DEC06UCOUC-UCO3:no",
+   "strategy": "favorite",
+   "ticker": "KXCHLLDPSPREAD-26DEC06UCOUC-UCO3",
+   "side": "no",
+   "legs": [],
+   "title": "U de Concepcion wins by more than 2.5 goals?",
+   "outcome": "NOT U de Concepcion wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxchlldpspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.244
+   },
+   "settles_at": "2026-12-06T19:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNBASPREAD-26DEC06LALOKC-LAL29:no": {
+   "id": "fav:KXNBASPREAD-26DEC06LALOKC-LAL29:no",
+   "strategy": "favorite",
+   "ticker": "KXNBASPREAD-26DEC06LALOKC-LAL29",
+   "side": "no",
+   "legs": [],
+   "title": "Los Angeles L wins by over 28.5 points",
+   "outcome": "NOT Los Angeles L wins by over 28.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnbaspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.5774
+   },
+   "settles_at": "2026-12-07T03:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXITFWMATCH-26DEC06CEUPHE-CEU:yes": {
+   "id": "fav:KXITFWMATCH-26DEC06CEUPHE-CEU:yes",
+   "strategy": "favorite",
+   "ticker": "KXITFWMATCH-26DEC06CEUPHE-CEU",
+   "side": "yes",
+   "legs": [],
+   "title": "Ann Akasha Ceuca wins",
+   "outcome": "Ann Akasha Ceuca",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxitfwmatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2232
+   },
+   "settles_at": "2026-12-06T18:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXDOTA2MAP-26DEC060600TTRISE-2-RISE:no": {
+   "id": "fav:KXDOTA2MAP-26DEC060600TTRISE-2-RISE:no",
+   "strategy": "favorite",
+   "ticker": "KXDOTA2MAP-26DEC060600TTRISE-2-RISE",
+   "side": "no",
+   "legs": [],
+   "title": "RISE wins map 2",
+   "outcome": "NOT RISE",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxdota2map",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.0357
+   },
+   "settles_at": "2026-12-06T14:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTC-26DEC0617-B45375:no": {
+   "id": "fav:KXBTC-26DEC0617-B45375:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC0617-B45375",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 6, 2026?",
+   "outcome": "NOT $45,250 to 45,499.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXROML1TOTAL-26DEC06UTAVOL-5:no": {
+   "id": "fav:KXROML1TOTAL-26DEC06UTAVOL-5:no",
+   "strategy": "favorite",
+   "ticker": "KXROML1TOTAL-26DEC06UTAVOL-5",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 4.5 goals be scored?",
+   "outcome": "NOT Over 4.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxroml1total",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.1399
+   },
+   "settles_at": "2026-12-06T16:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXITFWMATCH-26DEC06VILNAV-NAV:yes": {
+   "id": "fav:KXITFWMATCH-26DEC06VILNAV-NAV:yes",
+   "strategy": "favorite",
+   "ticker": "KXITFWMATCH-26DEC06VILNAV-NAV",
+   "side": "yes",
+   "legs": [],
+   "title": "Amanda Carolina Nava Elkin wins",
+   "outcome": "Amanda Carolina Nava Elkin",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxitfwmatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2024
+   },
+   "settles_at": "2026-12-06T18:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTC-26DEC0617-B45625:no": {
+   "id": "fav:KXBTC-26DEC0617-B45625:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC0617-B45625",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 6, 2026?",
+   "outcome": "NOT $45,500 to 45,749.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXTHAIL1TOTAL-26DEC06RATUTH-6:no": {
+   "id": "fav:KXTHAIL1TOTAL-26DEC06RATUTH-6:no",
+   "strategy": "favorite",
+   "ticker": "KXTHAIL1TOTAL-26DEC06RATUTH-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxthail1total",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.0982
+   },
+   "settles_at": "2026-12-06T15:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06ALLDAS-ALL:no": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06ALLDAS-ALL:no",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06ALLDAS-ALL",
+   "side": "no",
+   "legs": [],
+   "title": "Louis Allen wins",
+   "outcome": "NOT Louis Allen",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.1399
+   },
+   "settles_at": "2026-12-06T16:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTD-26DEC06SFNYG-SFKALLEN10-2:no": {
+   "id": "fav:KXNFLTD-26DEC06SFNYG-SFKALLEN10-2:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06SFNYG-SFKALLEN10-2",
+   "side": "no",
+   "legs": [],
+   "title": "Keenan Allen: 2+ touchdowns",
+   "outcome": "NOT Keenan Allen: 2+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXLALIGA1HSCORE-26DEC06ATHRMA-ATH0RMA3:no": {
+   "id": "fav:KXLALIGA1HSCORE-26DEC06ATHRMA-ATH0RMA3:no",
+   "strategy": "favorite",
+   "ticker": "KXLALIGA1HSCORE-26DEC06ATHRMA-ATH0RMA3",
+   "side": "no",
+   "legs": [],
+   "title": "Will the 1st half score be Real Madrid wins 3-0?",
+   "outcome": "NOT Real Madrid wins 1H 3-0",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxlaliga1hscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2128
+   },
+   "settles_at": "2026-12-06T18:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXSUPERLIGTOTAL-26DEC06GENEYU-6:no": {
+   "id": "fav:KXSUPERLIGTOTAL-26DEC06GENEYU-6:no",
+   "strategy": "favorite",
+   "ticker": "KXSUPERLIGTOTAL-26DEC06GENEYU-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxsuperligtotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.1607
+   },
+   "settles_at": "2026-12-06T17:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXITFWMATCH-26DEC06CEUPHE-PHE:no": {
+   "id": "fav:KXITFWMATCH-26DEC06CEUPHE-PHE:no",
+   "strategy": "favorite",
+   "ticker": "KXITFWMATCH-26DEC06CEUPHE-PHE",
+   "side": "no",
+   "legs": [],
+   "title": "Rachael Phelan wins",
+   "outcome": "NOT Rachael Phelan",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxitfwmatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2232
+   },
+   "settles_at": "2026-12-06T18:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXITFWMATCH-26DEC06VILNAV-VIL:no": {
+   "id": "fav:KXITFWMATCH-26DEC06VILNAV-VIL:no",
+   "strategy": "favorite",
+   "ticker": "KXITFWMATCH-26DEC06VILNAV-VIL",
+   "side": "no",
+   "legs": [],
+   "title": "Gabriela Vilar wins",
+   "outcome": "NOT Gabriela Vilar",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxitfwmatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.2024
+   },
+   "settles_at": "2026-12-06T18:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLFIRSTTD-26DEC06GBNO-GBKJOHNSON26:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06GBNO-GBKJOHNSON26:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06GBNO-GBKJOHNSON26",
+   "side": "no",
+   "legs": [],
+   "title": "Kaleb Johnson: 1st Touchdown",
+   "outcome": "NOT Kaleb Johnson",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXITFWMATCH-26DEC06LIUTRA-LIU:yes": {
+   "id": "fav:KXITFWMATCH-26DEC06LIUTRA-LIU:yes",
+   "strategy": "favorite",
+   "ticker": "KXITFWMATCH-26DEC06LIUTRA-LIU",
+   "side": "yes",
+   "legs": [],
+   "title": "Kallista Liu wins",
+   "outcome": "Kallista Liu",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxitfwmatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.244
+   },
+   "settles_at": "2026-12-06T19:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLRSHYDS-26DEC06DETATL-DETJGIBBS0-190:no": {
+   "id": "fav:KXNFLRSHYDS-26DEC06DETATL-DETJGIBBS0-190:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLRSHYDS-26DEC06DETATL-DETJGIBBS0-190",
+   "side": "no",
+   "legs": [],
+   "title": "Jahmyr Gibbs: 190+ rushing yards",
+   "outcome": "NOT Jahmyr Gibbs: 190+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflrshyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTOTAL-26DEC06JACCHI-71:no": {
+   "id": "fav:KXNFLTOTAL-26DEC06JACCHI-71:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTOTAL-26DEC06JACCHI-71",
+   "side": "no",
+   "legs": [],
+   "title": "Full Game: over 70.5 points scored?",
+   "outcome": "NOT Over 70.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLFIRSTTD-26DEC06JACCHI-CHIKRAYMOND14:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06JACCHI-CHIKRAYMOND14:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06JACCHI-CHIKRAYMOND14",
+   "side": "no",
+   "legs": [],
+   "title": "Kalif Raymond: 1st Touchdown",
+   "outcome": "NOT Kalif Raymond",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLFIRSTTD-26DEC06CINCLE-CLESSANDERS2:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06CINCLE-CLESSANDERS2:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06CINCLE-CLESSANDERS2",
+   "side": "no",
+   "legs": [],
+   "title": "Shedeur Sanders: 1st Touchdown",
+   "outcome": "NOT Shedeur Sanders",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLPASSTDS-26DEC06SFNYG-SFBPURDY13-5:no": {
+   "id": "fav:KXNFLPASSTDS-26DEC06SFNYG-SFBPURDY13-5:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLPASSTDS-26DEC06SFNYG-SFBPURDY13-5",
+   "side": "no",
+   "legs": [],
+   "title": "Brock Purdy: 5+ passing touchdowns",
+   "outcome": "NOT Brock Purdy: 5+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflpasstds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXSERIEBTOTAL-26DEC06ENTEMP-6:no": {
+   "id": "fav:KXSERIEBTOTAL-26DEC06ENTEMP-6:no",
+   "strategy": "favorite",
+   "ticker": "KXSERIEBTOTAL-26DEC06ENTEMP-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxseriebtotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.3899
+   },
+   "settles_at": "2026-12-06T22:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTD-26DEC06WASTEN-TENKOSBORN8-1:no": {
+   "id": "fav:KXNFLTD-26DEC06WASTEN-TENKOSBORN8-1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06WASTEN-TENKOSBORN8-1",
+   "side": "no",
+   "legs": [],
+   "title": "K.J. Osborn: 1+ touchdowns",
+   "outcome": "NOT K.J. Osborn: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXMLSSCORE-26DEC06DALSTL-DAL3STL2:no": {
+   "id": "fav:KXMLSSCORE-26DEC06DALSTL-DAL3STL2:no",
+   "strategy": "favorite",
+   "ticker": "KXMLSSCORE-26DEC06DALSTL-DAL3STL2",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Final score FC Dallas wins 3-2?",
+   "outcome": "NOT Reg Time: FC Dallas wins 3-2",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxmlsscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4315
+   },
+   "settles_at": "2026-12-06T23:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXLALIGAFTTS-26DEC06ATMRBB-NONE:no": {
+   "id": "fav:KXLALIGAFTTS-26DEC06ATMRBB-NONE:no",
+   "strategy": "favorite",
+   "ticker": "KXLALIGAFTTS-26DEC06ATMRBB-NONE",
+   "side": "no",
+   "legs": [],
+   "title": "Will no goal be scored?",
+   "outcome": "NOT No Goal",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxlaligaftts",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4107
+   },
+   "settles_at": "2026-12-06T23:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXMLSSCORE-26DEC06VANSJ-VAN1SJ2:no": {
+   "id": "fav:KXMLSSCORE-26DEC06VANSJ-VAN1SJ2:no",
+   "strategy": "favorite",
+   "ticker": "KXMLSSCORE-26DEC06VANSJ-VAN1SJ2",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Final score San Jose Earthquakes wins 2-1?",
+   "outcome": "NOT Reg Time: San Jose Earthquakes wins 2-1",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxmlsscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.5565
+   },
+   "settles_at": "2026-12-07T02:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLFIRSTTD-26DEC06WASTEN-TENCWARD1:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06WASTEN-TENCWARD1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06WASTEN-TENCWARD1",
+   "side": "no",
+   "legs": [],
+   "title": "Cam Ward: 1st Touchdown",
+   "outcome": "NOT Cam Ward",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTOTAL-26DEC06MIADEN-61:no": {
+   "id": "fav:KXNFLTOTAL-26DEC06MIADEN-61:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTOTAL-26DEC06MIADEN-61",
+   "side": "no",
+   "legs": [],
+   "title": "Full Game: over 60.5 points scored?",
+   "outcome": "NOT Over 60.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.4558
+   },
+   "settles_at": "2026-12-07T00:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTDPROT-26DEC06PHIARI-PHIJMILTON10-2:no": {
+   "id": "fav:KXNFLTDPROT-26DEC06PHIARI-PHIJMILTON10-2:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTDPROT-26DEC06PHIARI-PHIJMILTON10-2",
+   "side": "no",
+   "legs": [],
+   "title": "Joe Milton III: 2+ touchdowns (Protected)",
+   "outcome": "NOT Joe Milton III: 2+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltdprot",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.5808
+   },
+   "settles_at": "2026-12-07T03:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNBA1Q-26DEC06MILUTA-TIE:no": {
+   "id": "fav:KXNBA1Q-26DEC06MILUTA-TIE:no",
+   "strategy": "favorite",
+   "ticker": "KXNBA1Q-26DEC06MILUTA-TIE",
+   "side": "no",
+   "legs": [],
+   "title": "1st quarter tie",
+   "outcome": "NOT Tie",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnba1q",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.494
+   },
+   "settles_at": "2026-12-07T01:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNBA1Q-26DEC06ORLCLE-TIE:no": {
+   "id": "fav:KXNBA1Q-26DEC06ORLCLE-TIE:no",
+   "strategy": "favorite",
+   "ticker": "KXNBA1Q-26DEC06ORLCLE-TIE",
+   "side": "no",
+   "legs": [],
+   "title": "1st quarter tie",
+   "outcome": "NOT Tie",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnba1q",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.5357
+   },
+   "settles_at": "2026-12-07T02:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNBA1Q-26DEC06LALOKC-TIE:no": {
+   "id": "fav:KXNBA1Q-26DEC06LALOKC-TIE:no",
+   "strategy": "favorite",
+   "ticker": "KXNBA1Q-26DEC06LALOKC-TIE",
+   "side": "no",
+   "legs": [],
+   "title": "1st quarter tie",
+   "outcome": "NOT Tie",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnba1q",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 3818.8079,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 0.5774
+   },
+   "settles_at": "2026-12-07T03:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXHIGHTHOU-26DEC06-B80.5:no": {
+   "id": "fav:KXHIGHTHOU-26DEC06-B80.5:no",
+   "strategy": "favorite",
+   "ticker": "KXHIGHTHOU-26DEC06-B80.5",
+   "side": "no",
+   "legs": [],
+   "title": "Will the maximum temperature be 80-81° on Dec 6, 2026?",
+   "outcome": "NOT 80° to 81°",
+   "category": "Climate and Weather",
+   "url": "https://kalshi.com/markets/kxhighthou",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 1634.3812,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 1.2857
+   },
+   "settles_at": "2026-12-07T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTDPROT-26DEC07DALSEA-SEAJSMITHNJIGBA11-3:no": {
+   "id": "fav:KXNFLTDPROT-26DEC07DALSEA-SEAJSMITHNJIGBA11-3:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTDPROT-26DEC07DALSEA-SEAJSMITHNJIGBA11-3",
+   "side": "no",
+   "legs": [],
+   "title": "Jaxon Smith-Njigba: 3+ touchdowns (Protected)",
+   "outcome": "NOT Jaxon Smith-Njigba: 3+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltdprot",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 850.018,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 1.6294
+   },
+   "settles_at": "2026-12-08T04:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-3:no": {
+   "id": "fav:KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-3:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-3",
+   "side": "no",
+   "legs": [],
+   "title": "Javonte Williams: 3+ touchdowns",
+   "outcome": "NOT Javonte Williams: 3+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 850.018,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 1.6294
+   },
+   "settles_at": "2026-12-08T04:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXPANAMAWEEKLY-26DEC06-T180:yes": {
+   "id": "fav:KXPANAMAWEEKLY-26DEC06-T180:yes",
+   "strategy": "favorite",
+   "ticker": "KXPANAMAWEEKLY-26DEC06-T180",
+   "side": "yes",
+   "legs": [],
+   "title": "Will there be more than 180 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026?",
+   "outcome": "Above 180",
+   "category": "Politics",
+   "url": "https://kalshi.com/markets/kxpanamaweekly",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 464.7219,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 2.119
+   },
+   "settles_at": "2026-12-08T16:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTCD-26DEC0617-T43749.99:yes": {
+   "id": "fav:KXBTCD-26DEC0617-T43749.99:yes",
+   "strategy": "favorite",
+   "ticker": "KXBTCD-26DEC0617-T43749.99",
+   "side": "yes",
+   "legs": [],
+   "title": "Bitcoin price on Dec 6, 2026?",
+   "outcome": "$43,750 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtcd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXCPIYOY-26NOV-T3.8:no": {
+   "id": "fav:KXCPIYOY-26NOV-T3.8:no",
+   "strategy": "favorite",
+   "ticker": "KXCPIYOY-26NOV-T3.8",
+   "side": "no",
+   "legs": [],
+   "title": "Will the rate of CPI inflation be above 3.8% for the year ending in November 2026?",
+   "outcome": "NOT Above 3.8%",
+   "category": "Economics",
+   "url": "https://kalshi.com/markets/kxcpiyoy",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 145.8851,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 4.0774
+   },
+   "settles_at": "2026-12-10T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTC-26DEC1117-B47750:no": {
+   "id": "fav:KXBTC-26DEC1117-B47750:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC1117-B47750",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 11, 2026?",
+   "outcome": "NOT $47,500 to 47,999.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 97.9425,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 5.3725
+   },
+   "settles_at": "2026-12-11T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTC-26DEC1117-B46250:no": {
+   "id": "fav:KXBTC-26DEC1117-B46250:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC1117-B46250",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 11, 2026?",
+   "outcome": "NOT $46,000 to 46,499.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 97.9425,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 5.3725
+   },
+   "settles_at": "2026-12-11T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXBTC-26DEC1117-B45250:no": {
+   "id": "fav:KXBTC-26DEC1117-B45250:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC1117-B45250",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 11, 2026?",
+   "outcome": "NOT $45,000 to 45,499.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 97.9425,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 5.3725
+   },
+   "settles_at": "2026-12-11T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXNFLSPREAD-26DEC06BUFNE-NE8:no": {
+   "id": "fav:KXNFLSPREAD-26DEC06BUFNE-NE8:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLSPREAD-26DEC06BUFNE-NE8",
+   "side": "no",
+   "legs": [],
+   "title": "New England wins by over 7.5 points?",
+   "outcome": "NOT New England wins by over 7.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4697
+   },
+   "settles_at": "2026-12-07T00:25:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXETHD-26DEC1117-T1699.99:no": {
+   "id": "fav:KXETHD-26DEC1117-T1699.99:no",
+   "strategy": "favorite",
+   "ticker": "KXETHD-26DEC1117-T1699.99",
+   "side": "no",
+   "legs": [],
+   "title": "Ethereum price at Dec 11, 2026 at 5pm EST?",
+   "outcome": "NOT $1,700 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxethd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 97.9425,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 5.3725
+   },
+   "settles_at": "2026-12-11T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1:no": {
+   "id": "fav:KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1:no",
+   "strategy": "favorite",
+   "ticker": "KXSERIEAGOAL-26DEC06GENTOR-GENMOSMAJ18-1",
+   "side": "no",
+   "legs": [],
+   "title": "Milutin Osmajic: 1+ goals",
+   "outcome": "NOT Milutin Osmajic: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxserieagoal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.0565
+   },
+   "settles_at": "2026-12-06T14:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXBOXING-26DEC11TSUTSUFAZELD-FAZELD:no": {
+   "id": "fav:KXBOXING-26DEC11TSUTSUFAZELD-FAZELD:no",
+   "strategy": "favorite",
+   "ticker": "KXBOXING-26DEC11TSUTSUFAZELD-FAZELD",
+   "side": "no",
+   "legs": [],
+   "title": "Muheeb Fazeldin wins",
+   "outcome": "NOT Muheeb Fazeldin",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxboxing",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.97,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.97,
+    "contracts": 101,
+    "cost": 97.97,
+    "fees": 2.02,
+    "total_cost": 99.99,
+    "payout": 101.0,
+    "profit": 1.01,
+    "return_pct": 1.0101,
+    "annualized_pct": 89.8315,
+    "max_loss": 99.99,
+    "breakeven_prob": 0.99,
+    "days": 5.7232
+   },
+   "settles_at": "2026-12-12T06:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.97
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.97
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06EHRKRA-EHR:yes": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06EHRKRA-EHR:yes",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06EHRKRA-EHR",
+   "side": "yes",
+   "legs": [],
+   "title": "Nino Ehrenschneider wins",
+   "outcome": "Nino Ehrenschneider",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.0496
+   },
+   "settles_at": "2026-12-06T14:20:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNBASPREAD-26DEC06LALOKC-LAL27:no": {
+   "id": "fav:KXNBASPREAD-26DEC06LALOKC-LAL27:no",
+   "strategy": "favorite",
+   "ticker": "KXNBASPREAD-26DEC06LALOKC-LAL27",
+   "side": "no",
+   "legs": [],
+   "title": "Los Angeles L wins by over 26.5 points",
+   "outcome": "NOT Los Angeles L wins by over 26.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnbaspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.5774
+   },
+   "settles_at": "2026-12-07T03:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXMYSLTOTAL-26DEC06JOHKUA-3:yes": {
+   "id": "fav:KXMYSLTOTAL-26DEC06JOHKUA-3:yes",
+   "strategy": "favorite",
+   "ticker": "KXMYSLTOTAL-26DEC06JOHKUA-3",
+   "side": "yes",
+   "legs": [],
+   "title": "Will over 2.5 goals be scored?",
+   "outcome": "Over 2.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxmysltotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.1294
+   },
+   "settles_at": "2026-12-06T16:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXDOTA2MAP-26DEC060600TTRISE-2-TT:yes": {
+   "id": "fav:KXDOTA2MAP-26DEC060600TTRISE-2-TT:yes",
+   "strategy": "favorite",
+   "ticker": "KXDOTA2MAP-26DEC060600TTRISE-2-TT",
+   "side": "yes",
+   "legs": [],
+   "title": "Team Tidebound wins map 2",
+   "outcome": "Team Tidebound",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxdota2map",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.0357
+   },
+   "settles_at": "2026-12-06T14:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXBTC-26DEC0617-B45875:no": {
+   "id": "fav:KXBTC-26DEC0617-B45875:no",
+   "strategy": "favorite",
+   "ticker": "KXBTC-26DEC0617-B45875",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price range on Dec 6, 2026?",
+   "outcome": "NOT $45,750 to 45,999.99",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtc",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXETHD-26DEC0617-T1349.99:yes": {
+   "id": "fav:KXETHD-26DEC0617-T1349.99:yes",
+   "strategy": "favorite",
+   "ticker": "KXETHD-26DEC0617-T1349.99",
+   "side": "yes",
+   "legs": [],
+   "title": "Ethereum price at Dec 6, 2026 at 5pm EST?",
+   "outcome": "$1,350 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxethd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3725
+   },
+   "settles_at": "2026-12-06T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXLALIGATOTAL-26DEC06ATMRBB-1:yes": {
+   "id": "fav:KXLALIGATOTAL-26DEC06ATMRBB-1:yes",
+   "strategy": "favorite",
+   "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-1",
+   "side": "yes",
+   "legs": [],
+   "title": "Will over 0.5 goals be scored?",
+   "outcome": "Over 0.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxlaligatotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-140:no": {
+   "id": "fav:KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-140:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-140",
+   "side": "no",
+   "legs": [],
+   "title": "Jameson Williams: 140+ receiving yards",
+   "outcome": "NOT Jameson Williams: 140+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflrecyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLTD-26DEC06MIADEN-DENLHUMPHREY5-1:no": {
+   "id": "fav:KXNFLTD-26DEC06MIADEN-DENLHUMPHREY5-1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06MIADEN-DENLHUMPHREY5-1",
+   "side": "no",
+   "legs": [],
+   "title": "Lil'Jordan Humphrey: 1+ touchdowns",
+   "outcome": "NOT Lil'Jordan Humphrey: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.5808
+   },
+   "settles_at": "2026-12-07T03:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXEPLSCORE-26DEC06EVEFUL-EVE0FUL2:no": {
+   "id": "fav:KXEPLSCORE-26DEC06EVEFUL-EVE0FUL2:no",
+   "strategy": "favorite",
+   "ticker": "KXEPLSCORE-26DEC06EVEFUL-EVE0FUL2",
+   "side": "no",
+   "legs": [],
+   "title": "Final score Fulham FC wins 2-0?",
+   "outcome": "NOT Fulham FC wins 2-0",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeplscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.1607
+   },
+   "settles_at": "2026-12-06T17:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXTHAIL1SPREAD-26DEC06BURPOR-BUR3:no": {
+   "id": "fav:KXTHAIL1SPREAD-26DEC06BURPOR-BUR3:no",
+   "strategy": "favorite",
+   "ticker": "KXTHAIL1SPREAD-26DEC06BURPOR-BUR3",
+   "side": "no",
+   "legs": [],
+   "title": "Buriram wins by more than 2.5 goals?",
+   "outcome": "NOT Buriram wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxthail1spread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.119
+   },
+   "settles_at": "2026-12-06T16:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXSLGREECESPREAD-26DEC06KALLEV-LEV3:no": {
+   "id": "fav:KXSLGREECESPREAD-26DEC06KALLEV-LEV3:no",
+   "strategy": "favorite",
+   "ticker": "KXSLGREECESPREAD-26DEC06KALLEV-LEV3",
+   "side": "no",
+   "legs": [],
+   "title": "Levadiakos wins by more than 2.5 goals?",
+   "outcome": "NOT Levadiakos wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxslgreecespread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.1607
+   },
+   "settles_at": "2026-12-06T17:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLWINMARGIN-26DEC06SFNYG-NYG7TO14:no": {
+   "id": "fav:KXNFLWINMARGIN-26DEC06SFNYG-NYG7TO14:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLWINMARGIN-26DEC06SFNYG-NYG7TO14",
+   "side": "no",
+   "legs": [],
+   "title": "Will New York G win by 7 to 14 points?",
+   "outcome": "NOT New York G by 7 to 14",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflwinmargin",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXEPL1HSPREAD-26DEC06TOTARS-TOT2:no": {
+   "id": "fav:KXEPL1HSPREAD-26DEC06TOTARS-TOT2:no",
+   "strategy": "favorite",
+   "ticker": "KXEPL1HSPREAD-26DEC06TOTARS-TOT2",
+   "side": "no",
+   "legs": [],
+   "title": "Tottenham wins by more than 1.5 goals in the 1st Half",
+   "outcome": "NOT Tottenham wins the 1H by more than 1.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxepl1hspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3065
+   },
+   "settles_at": "2026-12-06T20:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXLIGUE1TOTAL-26DEC06ESTOL-6:no": {
+   "id": "fav:KXLIGUE1TOTAL-26DEC06ESTOL-6:no",
+   "strategy": "favorite",
+   "ticker": "KXLIGUE1TOTAL-26DEC06ESTOL-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxligue1total",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.2024
+   },
+   "settles_at": "2026-12-06T18:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLPASSYDS-26DEC06MIADEN-MIAKMCCORD14-250:no": {
+   "id": "fav:KXNFLPASSYDS-26DEC06MIADEN-MIAKMCCORD14-250:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLPASSYDS-26DEC06MIADEN-MIAKMCCORD14-250",
+   "side": "no",
+   "legs": [],
+   "title": "Kyle McCord: 250+ passing yards",
+   "outcome": "NOT Kyle McCord: 250+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflpassyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4558
+   },
+   "settles_at": "2026-12-07T00:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLFIRSTTD-26DEC06LACTB-TBCGODWIN14:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06LACTB-TBCGODWIN14:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06LACTB-TBCGODWIN14",
+   "side": "no",
+   "legs": [],
+   "title": "Chris Godwin Jr.: 1st Touchdown",
+   "outcome": "NOT Chris Godwin Jr.",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLWINMARGIN-26DEC06JACCHI-JAC15PLUS:no": {
+   "id": "fav:KXNFLWINMARGIN-26DEC06JACCHI-JAC15PLUS:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLWINMARGIN-26DEC06JACCHI-JAC15PLUS",
+   "side": "no",
+   "legs": [],
+   "title": "Will Jacksonville win by at least 15 points?",
+   "outcome": "NOT Jacksonville by 15 or more",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflwinmargin",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXMLSSCORE-26DEC06CLTCIN-CLT3CIN1:no": {
+   "id": "fav:KXMLSSCORE-26DEC06CLTCIN-CLT3CIN1:no",
+   "strategy": "favorite",
+   "ticker": "KXMLSSCORE-26DEC06CLTCIN-CLT3CIN1",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Final score Charlotte FC wins 3-1?",
+   "outcome": "NOT Reg Time: Charlotte FC wins 3-1",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxmlsscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.2857
+   },
+   "settles_at": "2026-12-06T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLTD-26DEC06DETATL-ATLKPITTS8-2:no": {
+   "id": "fav:KXNFLTD-26DEC06DETATL-ATLKPITTS8-2:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06DETATL-ATLKPITTS8-2",
+   "side": "no",
+   "legs": [],
+   "title": "Kyle Pitts Sr.: 2+ touchdowns",
+   "outcome": "NOT Kyle Pitts Sr.: 2+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXLIGAPORTUGALSPREAD-26DEC06ESTVIT-EST3:no": {
+   "id": "fav:KXLIGAPORTUGALSPREAD-26DEC06ESTVIT-EST3:no",
+   "strategy": "favorite",
+   "ticker": "KXLIGAPORTUGALSPREAD-26DEC06ESTVIT-EST3",
+   "side": "no",
+   "legs": [],
+   "title": "Estoril wins by more than 2.5 goals?",
+   "outcome": "NOT Estoril wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxligaportugalspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.369
+   },
+   "settles_at": "2026-12-06T22:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXMLSSCORE-26DEC06CLTCIN-CLT2CIN0:no": {
+   "id": "fav:KXMLSSCORE-26DEC06CLTCIN-CLT2CIN0:no",
+   "strategy": "favorite",
+   "ticker": "KXMLSSCORE-26DEC06CLTCIN-CLT2CIN0",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Final score Charlotte FC wins 2-0?",
+   "outcome": "NOT Reg Time: Charlotte FC wins 2-0",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxmlsscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.2857
+   },
+   "settles_at": "2026-12-06T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLRSHYDS-26DEC06SFNYG-NYGDSINGLETARY26-100:no": {
+   "id": "fav:KXNFLRSHYDS-26DEC06SFNYG-NYGDSINGLETARY26-100:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLRSHYDS-26DEC06SFNYG-NYGDSINGLETARY26-100",
+   "side": "no",
+   "legs": [],
+   "title": "Devin Singletary: 100+ rushing yards",
+   "outcome": "NOT Devin Singletary: 100+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflrshyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLRECYDS-26DEC06JACCHI-JACCRODRIGUEZ24-30:no": {
+   "id": "fav:KXNFLRECYDS-26DEC06JACCHI-JACCRODRIGUEZ24-30:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLRECYDS-26DEC06JACCHI-JACCRODRIGUEZ24-30",
+   "side": "no",
+   "legs": [],
+   "title": "Chris Rodriguez Jr.: 30+ receiving yards",
+   "outcome": "NOT Chris Rodriguez Jr.: 30+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflrecyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLFIRSTTD-26DEC06DETATL-ATLDLONDON5:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06DETATL-ATLDLONDON5:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06DETATL-ATLDLONDON5",
+   "side": "no",
+   "legs": [],
+   "title": "Drake London: 1st Touchdown",
+   "outcome": "NOT Drake London",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFL1HTOTAL-26DEC06CINCLE-8:yes": {
+   "id": "fav:KXNFL1HTOTAL-26DEC06CINCLE-8:yes",
+   "strategy": "favorite",
+   "ticker": "KXNFL1HTOTAL-26DEC06CINCLE-8",
+   "side": "yes",
+   "legs": [],
+   "title": "Will there be over 7.5 1H points scored?",
+   "outcome": "Over 7.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfl1htotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXECULPTOTAL-26DEC06CUEDSC-6:no": {
+   "id": "fav:KXECULPTOTAL-26DEC06CUEDSC-6:no",
+   "strategy": "favorite",
+   "ticker": "KXECULPTOTAL-26DEC06CUEDSC-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeculptotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4107
+   },
+   "settles_at": "2026-12-06T23:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLPASSTDS-26DEC06JACCHI-CHICWILLIAMS18-4:no": {
+   "id": "fav:KXNFLPASSTDS-26DEC06JACCHI-CHICWILLIAMS18-4:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLPASSTDS-26DEC06JACCHI-CHICWILLIAMS18-4",
+   "side": "no",
+   "legs": [],
+   "title": "Caleb Williams: 4+ passing touchdowns",
+   "outcome": "NOT Caleb Williams: 4+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflpasstds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNBASPREAD-26DEC06PHXHOU-PHX11:no": {
+   "id": "fav:KXNBASPREAD-26DEC06PHXHOU-PHX11:no",
+   "strategy": "favorite",
+   "ticker": "KXNBASPREAD-26DEC06PHXHOU-PHX11",
+   "side": "no",
+   "legs": [],
+   "title": "Phoenix wins by over 10.5 points",
+   "outcome": "NOT Phoenix wins by over 10.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnbaspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4315
+   },
+   "settles_at": "2026-12-06T23:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLFIRSTTD-26DEC06WASTEN-WASTBURKS13:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC06WASTEN-WASTBURKS13:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC06WASTEN-WASTBURKS13",
+   "side": "no",
+   "legs": [],
+   "title": "Treylon Burks: 1st Touchdown",
+   "outcome": "NOT Treylon Burks",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4524
+   },
+   "settles_at": "2026-12-07T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLOT-26DEC06BUFNE-Y:no": {
+   "id": "fav:KXNFLOT-26DEC06BUFNE-Y:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLOT-26DEC06BUFNE-Y",
+   "side": "no",
+   "legs": [],
+   "title": "Buffalo vs New England goes to overtime?",
+   "outcome": "NOT Game goes to overtime",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflot",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4697
+   },
+   "settles_at": "2026-12-07T00:25:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLSPREAD-26DEC06MIADEN-MIA5:no": {
+   "id": "fav:KXNFLSPREAD-26DEC06MIADEN-MIA5:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLSPREAD-26DEC06MIADEN-MIA5",
+   "side": "no",
+   "legs": [],
+   "title": "Miami wins by over 4.5 points?",
+   "outcome": "NOT Miami wins by over 4.5 points",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.4558
+   },
+   "settles_at": "2026-12-07T00:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLTDPROT-26DEC06CARMIN-MINBYUROSEK85-1:no": {
+   "id": "fav:KXNFLTDPROT-26DEC06CARMIN-MINBYUROSEK85-1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTDPROT-26DEC06CARMIN-MINBYUROSEK85-1",
+   "side": "no",
+   "legs": [],
+   "title": "Ben Yurosek: 1+ touchdowns (Protected)",
+   "outcome": "NOT Ben Yurosek: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltdprot",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.5947
+   },
+   "settles_at": "2026-12-07T03:25:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXLIGAMXSCORE-26DEC06CDGMON-CDG3MON0:no": {
+   "id": "fav:KXLIGAMXSCORE-26DEC06CDGMON-CDG3MON0:no",
+   "strategy": "favorite",
+   "ticker": "KXLIGAMXSCORE-26DEC06CDGMON-CDG3MON0",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Final score CD Guadalajara wins 3-0?",
+   "outcome": "NOT Reg Time: CD Guadalajara wins 3-0",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxligamxscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.6655
+   },
+   "settles_at": "2026-12-07T05:07:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLTD-26DEC06CARMIN-MINCWHITE82-1:no": {
+   "id": "fav:KXNFLTD-26DEC06CARMIN-MINCWHITE82-1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06CARMIN-MINCWHITE82-1",
+   "side": "no",
+   "legs": [],
+   "title": "Cody White: 1+ touchdowns",
+   "outcome": "NOT Cody White: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 159297.8181,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 0.5947
+   },
+   "settles_at": "2026-12-07T03:25:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXZAIVREQ-06DEC26-T3P3:yes": {
+   "id": "fav:KXZAIVREQ-06DEC26-T3P3:yes",
+   "strategy": "favorite",
+   "ticker": "KXZAIVREQ-06DEC26-T3P3",
+   "side": "yes",
+   "legs": [],
+   "title": "Z.AI Vercel share of AI Gateway requests across the top labs above 3.3%",
+   "outcome": "Above 3.3%",
+   "category": "Science and Technology",
+   "url": "https://kalshi.com/markets/kxzaivreq",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 93773.0332,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 1.0774
+   },
+   "settles_at": "2026-12-07T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXZAIVSPEND-06DEC26-T2P8:yes": {
+   "id": "fav:KXZAIVSPEND-06DEC26-T2P8:yes",
+   "strategy": "favorite",
+   "ticker": "KXZAIVSPEND-06DEC26-T2P8",
+   "side": "yes",
+   "legs": [],
+   "title": "Z.AI Vercel share of AI Gateway spend across the top labs above 2.8%",
+   "outcome": "Above 2.8%",
+   "category": "Science and Technology",
+   "url": "https://kalshi.com/markets/kxzaivspend",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 93773.0332,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 1.0774
+   },
+   "settles_at": "2026-12-07T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXHIGHTBOS-26DEC06-B47.5:no": {
+   "id": "fav:KXHIGHTBOS-26DEC06-B47.5:no",
+   "strategy": "favorite",
+   "ticker": "KXHIGHTBOS-26DEC06-B47.5",
+   "side": "no",
+   "legs": [],
+   "title": "Will the maximum temperature be 47-48° on Dec 6, 2026?",
+   "outcome": "NOT 47° to 48°",
+   "category": "Climate and Weather",
+   "url": "https://kalshi.com/markets/kxhightbos",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 30864.8867,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 1.2857
+   },
+   "settles_at": "2026-12-07T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXWTI-26DEC0714-T85.99:no": {
+   "id": "fav:KXWTI-26DEC0714-T85.99:no",
+   "strategy": "favorite",
+   "ticker": "KXWTI-26DEC0714-T85.99",
+   "side": "no",
+   "legs": [],
+   "title": "Will the WTI crude oil settlement price be above 85.99 USD/Bbl on Dec 7, 2026?",
+   "outcome": "NOT Above $85.99",
+   "category": "Commodities",
+   "url": "https://kalshi.com/markets/kxwti",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 33932.7008,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 1.2649
+   },
+   "settles_at": "2026-12-07T19:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLFIRSTTD-26DEC07DALSEA-SEAEWILSON23:no": {
+   "id": "fav:KXNFLFIRSTTD-26DEC07DALSEA-SEAEWILSON23:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLFIRSTTD-26DEC07DALSEA-SEAEWILSON23",
+   "side": "no",
+   "legs": [],
+   "title": "Emanuel Wilson: 1st Touchdown",
+   "outcome": "NOT Emanuel Wilson",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflfirsttd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 9134.0048,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 1.6294
+   },
+   "settles_at": "2026-12-08T04:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06TALFAU-FAU:yes": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06TALFAU-FAU:yes",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06TALFAU-FAU",
+   "side": "yes",
+   "legs": [],
+   "title": "Thomas Faurel wins",
+   "outcome": "Thomas Faurel",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.0357
+   },
+   "settles_at": "2026-12-06T14:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXATPCHALLENGERMATCH-26DEC06EHRKRA-KRA:no": {
+   "id": "fav:KXATPCHALLENGERMATCH-26DEC06EHRKRA-KRA:no",
+   "strategy": "favorite",
+   "ticker": "KXATPCHALLENGERMATCH-26DEC06EHRKRA-KRA",
+   "side": "no",
+   "legs": [],
+   "title": "Tomas Krajcovic wins",
+   "outcome": "NOT Tomas Krajcovic",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxatpchallengermatch",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.0496
+   },
+   "settles_at": "2026-12-06T14:20:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXEFLCHAMPIONSHIPGAME-26DEC06BURPNE-PNE:no": {
+   "id": "fav:KXEFLCHAMPIONSHIPGAME-26DEC06BURPNE-PNE:no",
+   "strategy": "favorite",
+   "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC06BURPNE-PNE",
+   "side": "no",
+   "legs": [],
+   "title": "Preston wins",
+   "outcome": "NOT Preston",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeflchampionshipgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.0774
+   },
+   "settles_at": "2026-12-06T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXNCAAWBGAME-26DEC06FSUND-FSU:no": {
+   "id": "fav:KXNCAAWBGAME-26DEC06FSUND-FSU:no",
+   "strategy": "favorite",
+   "ticker": "KXNCAAWBGAME-26DEC06FSUND-FSU",
+   "side": "no",
+   "legs": [],
+   "title": "Florida St. wins",
+   "outcome": "NOT Florida St.",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxncaawbgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.2857
+   },
+   "settles_at": "2026-12-06T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXFEDMENTION-26DEC-EGG:no": {
+   "id": "fav:KXFEDMENTION-26DEC-EGG:no",
+   "strategy": "favorite",
+   "ticker": "KXFEDMENTION-26DEC-EGG",
+   "side": "no",
+   "legs": [],
+   "title": "Will Kevin Warsh say Egg at his Dec 2026 press conference?",
+   "outcome": "NOT Egg",
+   "category": "Mentions",
+   "url": "https://kalshi.com/markets/kxfedmention",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 510.1425,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 4.0774
+   },
+   "settles_at": "2026-12-10T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXUECLTOTAL-26DEC10AGFTWE-6:no": {
+   "id": "fav:KXUECLTOTAL-26DEC10AGFTWE-6:no",
+   "strategy": "favorite",
+   "ticker": "KXUECLTOTAL-26DEC10AGFTWE-6",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 5.5 goals be scored?",
+   "outcome": "NOT Over 5.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxuecltotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 423.936,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 4.4524
+   },
+   "settles_at": "2026-12-11T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXUECLSPREAD-26DEC10MJAPAF-MJA3:no": {
+   "id": "fav:KXUECLSPREAD-26DEC10MJAPAF-MJA3:no",
+   "strategy": "favorite",
+   "ticker": "KXUECLSPREAD-26DEC10MJAPAF-MJA3",
+   "side": "no",
+   "legs": [],
+   "title": "Mjallby wins by more than 2.5 goals?",
+   "outcome": "NOT Mjallby wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxueclspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 423.936,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 4.4524
+   },
+   "settles_at": "2026-12-11T00:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXBTCD-26DEC1117-T56999.99:no": {
+   "id": "fav:KXBTCD-26DEC1117-T56999.99:no",
+   "strategy": "favorite",
+   "ticker": "KXBTCD-26DEC1117-T56999.99",
+   "side": "no",
+   "legs": [],
+   "title": "Bitcoin price on Dec 11, 2026?",
+   "outcome": "NOT $57,000 or above",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxbtcd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 294.5378,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 5.3725
+   },
+   "settles_at": "2026-12-11T22:05:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXIDNSLGAME-26DEC06SLEPER-SLE:no": {
+   "id": "fav:KXIDNSLGAME-26DEC06SLEPER-SLE:no",
+   "strategy": "favorite",
+   "ticker": "KXIDNSLGAME-26DEC06SLEPER-SLE",
+   "side": "no",
+   "legs": [],
+   "title": "PSS Sleman wins",
+   "outcome": "NOT PSS Sleman",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxidnslgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.0774
+   },
+   "settles_at": "2026-12-06T15:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXFACUPGAME-26DEC06SALBLP-SAL:no": {
+   "id": "fav:KXFACUPGAME-26DEC06SALBLP-SAL:no",
+   "strategy": "favorite",
+   "ticker": "KXFACUPGAME-26DEC06SALBLP-SAL",
+   "side": "no",
+   "legs": [],
+   "title": "Reg Time: Salisbury wins",
+   "outcome": "NOT Reg Time: Salisbury",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxfacupgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.0878
+   },
+   "settles_at": "2026-12-06T15:15:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXSLGREECEGAME-26DEC06PAOKVOL-VOL:no": {
+   "id": "fav:KXSLGREECEGAME-26DEC06PAOKVOL-VOL:no",
+   "strategy": "favorite",
+   "ticker": "KXSLGREECEGAME-26DEC06PAOKVOL-VOL",
+   "side": "no",
+   "legs": [],
+   "title": "Volos wins",
+   "outcome": "NOT Volos",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxslgreecegame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.3065
+   },
+   "settles_at": "2026-12-06T20:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXEREDIVISIESPREAD-26DEC06ADOEXC-EXC3:no": {
+   "id": "fav:KXEREDIVISIESPREAD-26DEC06ADOEXC-EXC3:no",
+   "strategy": "favorite",
+   "ticker": "KXEREDIVISIESPREAD-26DEC06ADOEXC-EXC3",
+   "side": "no",
+   "legs": [],
+   "title": "Excelsior wins by more than 2.5 goals?",
+   "outcome": "NOT Excelsior wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeredivisiespread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.2753
+   },
+   "settles_at": "2026-12-06T19:45:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXEERSTEDIVTOTAL-26DEC06EINROD-1:yes": {
+   "id": "fav:KXEERSTEDIVTOTAL-26DEC06EINROD-1:yes",
+   "strategy": "favorite",
+   "ticker": "KXEERSTEDIVTOTAL-26DEC06EINROD-1",
+   "side": "yes",
+   "legs": [],
+   "title": "Will over 0.5 goals be scored?",
+   "outcome": "Over 0.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeerstedivtotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.1815
+   },
+   "settles_at": "2026-12-06T17:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXSERIEASPREAD-26DEC12LECSAS-SAS3:no": {
+   "id": "fav:KXSERIEASPREAD-26DEC12LECSAS-SAS3:no",
+   "strategy": "favorite",
+   "ticker": "KXSERIEASPREAD-26DEC12LECSAS-SAS3",
+   "side": "no",
+   "legs": [],
+   "title": "Sassuolo wins by more than 2.5 goals?",
+   "outcome": "NOT Sassuolo wins by more than 2.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxserieaspread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.96,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.96,
+    "contracts": 102,
+    "cost": 97.92,
+    "fees": 2.04,
+    "total_cost": 99.96,
+    "payout": 102.0,
+    "profit": 2.04,
+    "return_pct": 2.0408,
+    "annualized_pct": 220.725,
+    "max_loss": 99.96,
+    "breakeven_prob": 0.98,
+    "days": 6.3274
+   },
+   "settles_at": "2026-12-12T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.96
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.96
+  },
+  "fav:KXNFLTD-26DEC06CINCLE-CLEBWHITEHEART86-1:no": {
+   "id": "fav:KXNFLTD-26DEC06CINCLE-CLEBWHITEHEART86-1:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLTD-26DEC06CINCLE-CLEBWHITEHEART86-1",
+   "side": "no",
+   "legs": [],
+   "title": "Blake Whiteheart: 1+ touchdowns",
+   "outcome": "NOT Blake Whiteheart: 1+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnfltd",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXNBAAST-26DEC06LALOKC-OKCAMITCHELL25-8:no": {
+   "id": "fav:KXNBAAST-26DEC06LALOKC-OKCAMITCHELL25-8:no",
+   "strategy": "favorite",
+   "ticker": "KXNBAAST-26DEC06LALOKC-OKCAMITCHELL25-8",
+   "side": "no",
+   "legs": [],
+   "title": "Ajay Mitchell: 8+ assists",
+   "outcome": "NOT Ajay Mitchell: 8+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnbaast",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.5774
+   },
+   "settles_at": "2026-12-07T03:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXIDNSLTOTAL-26DEC06SLEPER-7:no": {
+   "id": "fav:KXIDNSLTOTAL-26DEC06SLEPER-7:no",
+   "strategy": "favorite",
+   "ticker": "KXIDNSLTOTAL-26DEC06SLEPER-7",
+   "side": "no",
+   "legs": [],
+   "title": "Will over 6.5 goals be scored?",
+   "outcome": "NOT Over 6.5 goals scored",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxidnsltotal",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.2024
+   },
+   "settles_at": "2026-12-06T18:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXXRP15M-26DEC060815-15:yes": {
+   "id": "fav:KXXRP15M-26DEC060815-15:yes",
+   "strategy": "favorite",
+   "ticker": "KXXRP15M-26DEC060815-15",
+   "side": "yes",
+   "legs": [],
+   "title": "XRP price up in next 15 mins?",
+   "outcome": "Target Price: $0.7765",
+   "category": "Crypto",
+   "url": "https://kalshi.com/markets/kxxrp15m",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.949,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.949,
+    "contracts": 103,
+    "cost": 97.75,
+    "fees": 2.06,
+    "total_cost": 99.81,
+    "payout": 103.0,
+    "profit": 3.19,
+    "return_pct": 3.1961,
+    "annualized_pct": 9706267.4364,
+    "max_loss": 99.81,
+    "breakeven_prob": 0.969,
+    "days": 0.0079
+   },
+   "settles_at": "2026-12-06T13:20:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.949
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.949
+  },
+  "fav:KXNFLPASSYDS-26DEC06CINCLE-CLESSANDERS2-300:no": {
+   "id": "fav:KXNFLPASSYDS-26DEC06CINCLE-CLESSANDERS2-300:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLPASSYDS-26DEC06CINCLE-CLESSANDERS2-300",
+   "side": "no",
+   "legs": [],
+   "title": "Shedeur Sanders: 300+ passing yards",
+   "outcome": "NOT Shedeur Sanders: 300+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflpassyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXROML1SPREAD-26DEC06UTAVOL-VOL2:no": {
+   "id": "fav:KXROML1SPREAD-26DEC06UTAVOL-VOL2:no",
+   "strategy": "favorite",
+   "ticker": "KXROML1SPREAD-26DEC06UTAVOL-VOL2",
+   "side": "no",
+   "legs": [],
+   "title": "Voluntari wins by more than 1.5 goals?",
+   "outcome": "NOT Voluntari wins by more than 1.5 goals",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxroml1spread",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.1399
+   },
+   "settles_at": "2026-12-06T16:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXEPLSCORE-26DEC06TOTARS-TOT2ARS2:no": {
+   "id": "fav:KXEPLSCORE-26DEC06TOTARS-TOT2ARS2:no",
+   "strategy": "favorite",
+   "ticker": "KXEPLSCORE-26DEC06TOTARS-TOT2ARS2",
+   "side": "no",
+   "legs": [],
+   "title": "Final score Draw 2-2?",
+   "outcome": "NOT Draw 2-2",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeplscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.2649
+   },
+   "settles_at": "2026-12-06T19:30:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXNFLRECYDS-26DEC06CINCLE-CLEKCONCEPCION1-100:no": {
+   "id": "fav:KXNFLRECYDS-26DEC06CINCLE-CLEKCONCEPCION1-100:no",
+   "strategy": "favorite",
+   "ticker": "KXNFLRECYDS-26DEC06CINCLE-CLEKCONCEPCION1-100",
+   "side": "no",
+   "legs": [],
+   "title": "KC Concepcion Jr.: 100+ receiving yards",
+   "outcome": "NOT KC Concepcion Jr.: 100+",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxnflrecyds",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.3274
+   },
+   "settles_at": "2026-12-06T21:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXNCAAWBGAME-26DEC06FSUND-ND:yes": {
+   "id": "fav:KXNCAAWBGAME-26DEC06FSUND-ND:yes",
+   "strategy": "favorite",
+   "ticker": "KXNCAAWBGAME-26DEC06FSUND-ND",
+   "side": "yes",
+   "legs": [],
+   "title": "Notre Dame wins",
+   "outcome": "Notre Dame",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxncaawbgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.2857
+   },
+   "settles_at": "2026-12-06T20:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXNCAAMBGAME-26DEC06UNACHAR-UNA:no": {
+   "id": "fav:KXNCAAMBGAME-26DEC06UNACHAR-UNA:no",
+   "strategy": "favorite",
+   "ticker": "KXNCAAMBGAME-26DEC06UNACHAR-UNA",
+   "side": "no",
+   "legs": [],
+   "title": "North Alabama wins",
+   "outcome": "NOT North Alabama",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxncaambgame",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.369
+   },
+   "settles_at": "2026-12-06T22:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
+  },
+  "fav:KXEPLSCORE-26DEC06EVEFUL-EVE2FUL2:no": {
+   "id": "fav:KXEPLSCORE-26DEC06EVEFUL-EVE2FUL2:no",
+   "strategy": "favorite",
+   "ticker": "KXEPLSCORE-26DEC06EVEFUL-EVE2FUL2",
+   "side": "no",
+   "legs": [],
+   "title": "Final score Draw 2-2?",
+   "outcome": "NOT Draw 2-2",
+   "category": "Sports",
+   "url": "https://kalshi.com/markets/kxeplscore",
+   "first_seen": "2026-12-06T13:09:33+00:00",
+   "first_price": 0.95,
+   "first_bet": {
+    "stake": 100.0,
+    "price": 0.95,
+    "contracts": 103,
+    "cost": 97.85,
+    "fees": 2.06,
+    "total_cost": 99.91,
+    "payout": 103.0,
+    "profit": 3.09,
+    "return_pct": 3.0928,
+    "annualized_pct": 6734580.4324,
+    "max_loss": 99.91,
+    "breakeven_prob": 0.97,
+    "days": 0.1607
+   },
+   "settles_at": "2026-12-06T17:00:00+00:00",
+   "samples": [
+    [
+     "2026-12-06T13:09:33+00:00",
+     0.95
+    ]
+   ],
+   "result": null,
+   "last_seen": "2026-12-06T13:09:33+00:00",
+   "last_price": 0.95
   }
  },
  "archived": {
@@ -428465,19 +433877,19 @@
   "staked": 0.0
  },
  "summary": {
-  "tracked": 9580,
-  "resolved": 9002,
-  "wins": 8606,
-  "win_rate": 0.956,
-  "profit": -20811.19,
-  "staked": 899636.19,
-  "roi_pct": -2.31,
+  "tracked": 9698,
+  "resolved": 9122,
+  "wins": 8724,
+  "win_rate": 0.9564,
+  "profit": -20780.27,
+  "staked": 911628.27,
+  "roi_pct": -2.28,
   "by_strategy": {
    "favorite": {
-    "resolved": 8993,
-    "wins": 8602,
-    "profit": -20381.94,
-    "staked": 898738.94
+    "resolved": 9113,
+    "wins": 8720,
+    "profit": -20351.02,
+    "staked": 910731.02
    },
    "arbitrage": {
     "resolved": 9,
@@ -428487,5 +433899,5 @@
    }
   }
  },
- "updated_at": "2026-12-06T03:48:08+00:00"
+ "updated_at": "2026-12-06T13:09:33+00:00"
 }
